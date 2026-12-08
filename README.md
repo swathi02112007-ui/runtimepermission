@@ -260,6 +260,23 @@ public class MainActivity extends AppCompatActivity {
 
 ```
 
+## AndroidManifest.xml:
+
+```
+<uses-permission android:name="android.permission.CAMERA" />
+
+<uses-permission
+    android:name="android.permission.READ_EXTERNAL_STORAGE"
+    android:maxSdkVersion="32" />
+
+<uses-permission
+    android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+    android:maxSdkVersion="28" />
+
+<uses-permission
+     android:name="android.permission.READ_MEDIA_IMAGES" />
+```
+
 ## OUTPUT
 
 <img width="1917" height="1010" alt="image" src="https://github.com/user-attachments/assets/8c813d8b-315e-4d43-b5c9-40207caebbba" />
