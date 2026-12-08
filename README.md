@@ -268,7 +268,3 @@ public class MainActivity extends AppCompatActivity {
 
 Thus a Simple Android Application to request storage and camera permission at RunTime in Android Studio is developed and executed successfully.
 
-
-
-## RESULT
-Thus a Simple Android Application to request storage and camera permission at RunTime in Android Studio is developed and executed successfully.
